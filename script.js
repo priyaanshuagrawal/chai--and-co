@@ -159,7 +159,7 @@ document.getElementById("reservationForm").addEventListener("submit", function(e
                   `*Date:* ${date}%0A` +
                   `*Time:* ${time}%0A` +
                   `*Guests:* ${guests}`;
-
   window.open(`https://wa.me{CAFE_WHATSAPP}?text=${message}`, "_blank");
+  
   modal.classList.remove("show");
 });
